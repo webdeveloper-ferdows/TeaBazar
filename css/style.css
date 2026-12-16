@@ -1,0 +1,18 @@
+body {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin: auto 5%;
+}
+
+li {
+    font-size: 1.5rem;
+}
+
+section {
+    background: #03563c;
+    display: grid;
+    grid-template-columns: auto auto auto auto;
+    margin: 10px auto;
+    justify-content: center;
+    gap: 20px;
+    padding: 10px;
+}
